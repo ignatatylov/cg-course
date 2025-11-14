@@ -1,0 +1,17 @@
+C:\WINDOWS\system32\wsl.exe --distribution Ubuntu-22.04 --exec /bin/bash -c "export CMAKE_COLOR_DIAGNOSTICS=ON && export CLION_IDE=TRUE && export JETBRAINS_IDE=TRUE && cd '/mnt/d/programs/C++/cg-course/lw4/task1/cmake-build-debug' && /usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G 'CodeBlocks - Unix Makefiles' -S '/mnt/d/programs/C++/cg-course/lw4/task1' -B '/mnt/d/programs/C++/cg-course/lw4/task1/cmake-build-debug'"
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Including Wayland support
+-- Including X11 support
+-- Looking for memfd_create
+-- Looking for memfd_create - found
+CMake Error at cmake-build-debug/_deps/glfw-src/src/CMakeLists.txt:76 (message):
+  Failed to find wayland-scanner
+
+
+-- Configuring incomplete, errors occurred!
+See also "/mnt/d/programs/C++/cg-course/lw4/task1/cmake-build-debug/CMakeFiles/CMakeOutput.log".

@@ -1,0 +1,213 @@
+{
+  "created_at": "2025-11-10T22:46:56.519548",
+  "version": "0.1",
+  "mtllibs": [
+    "InteriorTest.mtl"
+  ],
+  "vertex_buffers": [
+    {
+      "material": "Aluminium",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 0,
+      "byte_length": 62976
+    },
+    {
+      "material": "Book",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 62976,
+      "byte_length": 1152
+    },
+    {
+      "material": "Book2",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 64128,
+      "byte_length": 576
+    },
+    {
+      "material": "Carpet",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 64704,
+      "byte_length": 192
+    },
+    {
+      "material": "Cermin",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 64896,
+      "byte_length": 192
+    },
+    {
+      "material": "Cusion",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 65088,
+      "byte_length": 129024
+    },
+    {
+      "material": "Emmision",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 194112,
+      "byte_length": 380160
+    },
+    {
+      "material": "Floor",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 574272,
+      "byte_length": 57792
+    },
+    {
+      "material": "Gelas",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 632064,
+      "byte_length": 164736
+    },
+    {
+      "material": "InsideBook",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 796800,
+      "byte_length": 1728
+    },
+    {
+      "material": "Jam",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 798528,
+      "byte_length": 576
+    },
+    {
+      "material": "Kaca",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 799104,
+      "byte_length": 7296
+    },
+    {
+      "material": "KerangkaLemari",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 806400,
+      "byte_length": 79296
+    },
+    {
+      "material": "Lemari",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 885696,
+      "byte_length": 103296
+    },
+    {
+      "material": "Meja",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 988992,
+      "byte_length": 2688
+    },
+    {
+      "material": "Netflix",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 991680,
+      "byte_length": 192
+    },
+    {
+      "material": "None",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 991872,
+      "byte_length": 39936
+    },
+    {
+      "material": "Picture",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1031808,
+      "byte_length": 192
+    },
+    {
+      "material": "Picture2",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1032000,
+      "byte_length": 192
+    },
+    {
+      "material": "Picture3",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1032192,
+      "byte_length": 192
+    },
+    {
+      "material": "Picture4",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1032384,
+      "byte_length": 192
+    },
+    {
+      "material": "PictureBorder",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1032576,
+      "byte_length": 9984
+    },
+    {
+      "material": "Roof",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1042560,
+      "byte_length": 4800
+    },
+    {
+      "material": "SideTegel",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1047360,
+      "byte_length": 458880
+    },
+    {
+      "material": "Side_Wall",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1506240,
+      "byte_length": 192
+    },
+    {
+      "material": "Sofa",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 1506432,
+      "byte_length": 1763328
+    },
+    {
+      "material": "Sofa_Kecil",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 3269760,
+      "byte_length": 221184
+    },
+    {
+      "material": "TV",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 3490944,
+      "byte_length": 3264
+    },
+    {
+      "material": "TiangMeja",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 3494208,
+      "byte_length": 119808
+    },
+    {
+      "material": "Tree",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 3614016,
+      "byte_length": 16896
+    },
+    {
+      "material": "Tree07_4K",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 3630912,
+      "byte_length": 7680
+    },
+    {
+      "material": "Tree_Branch",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 3638592,
+      "byte_length": 50112
+    },
+    {
+      "material": "Wall",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 3688704,
+      "byte_length": 2112
+    },
+    {
+      "material": "Wall_Down",
+      "vertex_format": "T2F_N3F_V3F",
+      "byte_offset": 3690816,
+      "byte_length": 1536
+    }
+  ]
+}

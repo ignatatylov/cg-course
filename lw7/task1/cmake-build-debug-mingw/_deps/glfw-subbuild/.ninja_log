@@ -1,0 +1,21 @@
+# ninja log v5
+0	52	7688035173611116	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	65451f9b6cc7b4ab
+0	52	7688035173611116	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	65451f9b6cc7b4ab
+53	19595	7688035369045362	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	9afcfabcb187c1e6
+53	19595	7688035369045362	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	9afcfabcb187c1e6
+19595	34004	0	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	628e1852392afd02
+19595	34004	0	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	628e1852392afd02
+34004	34048	7688035513573235	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	6694890ceacceb42
+34004	34048	7688035513573235	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	6694890ceacceb42
+34048	34090	7688035513995917	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	608a8ef5d27d675a
+34048	34090	7688035513995917	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	608a8ef5d27d675a
+34090	34134	7688035514446208	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	431a81fe9a555a58
+34090	34134	7688035514446208	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	431a81fe9a555a58
+34134	34174	7688035514838700	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	ce4858011f527e9a
+34134	34174	7688035514838700	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	ce4858011f527e9a
+34174	34219	7688035515294895	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	726315962b6987e4
+34174	34219	7688035515294895	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	726315962b6987e4
+34219	34275	7688035515844508	CMakeFiles/glfw-populate-complete	ad8e7dca39d4541a
+34219	34275	7688035515844508	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	ad8e7dca39d4541a
+34219	34275	7688035515844508	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	ad8e7dca39d4541a
+34219	34275	7688035515844508	D:/programs/C++/cg-course/lw7/task1/cmake-build-debug-mingw/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	ad8e7dca39d4541a

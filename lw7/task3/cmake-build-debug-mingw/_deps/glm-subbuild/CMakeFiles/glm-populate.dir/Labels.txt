@@ -1,0 +1,14 @@
+# Target labels
+ glm-populate
+# Source files and their labels
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/CMakeFiles/glm-populate
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/CMakeFiles/glm-populate.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/CMakeFiles/glm-populate-complete.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-build.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-configure.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-download.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-install.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-mkdir.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-patch.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-test.rule
+D:/programs/C++/cg-course/lw7/task3/cmake-build-debug-mingw/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-update.rule

@@ -1,0 +1,3 @@
+/mnt/d/programs/C++/cg-course/lw3/flowers/cmake-build-debug/CMakeFiles/flowers.dir
+/mnt/d/programs/C++/cg-course/lw3/flowers/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/d/programs/C++/cg-course/lw3/flowers/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алхимия</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #f7f7f7, #e3e3e3);
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h2 {
+      color: #444;
+    }
+
+    #game {
+      display: flex;
+      justify-content: space-between;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 80px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    #left-panel, #right-panel {
+      width: 45%;
+      padding: 15px;
+      background: #fafafa;
+      border-radius: 10px;
+    }
+
+    #left-panel {
+      border-right: 3px solid #ddd;
+    }
+
+    #experiment-field {
+      border: 2px dashed #bbb;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      background: #f4f4f4;
+      transition: background 0.3s;
+    }
+
+    #experiment-field:hover {
+      background: #eaeaea;
+    }
+
+    #open-elements img, #experiment-field img {
+      width: 60px;
+      height: 60px;
+      cursor: pointer;
+      margin: 5px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    #open-elements img:hover, #experiment-field img:hover {
+      transform: scale(1.1);
+      box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: #3498db;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #2980b9;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    #trash-bin {
+      width: 100px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      background: #ff5555;
+      color: white;
+      border-radius: 10px;
+      margin: 20px auto;
+      cursor: pointer;
+    }
+
+    .explosion {
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(255, 150, 0, 0.9) 10%, rgba(255, 255, 0, 0.7) 40%, rgba(0, 0, 0, 0) 70%);
+      border-radius: 50%;
+      opacity: 1;
+      transform: scale(1);
+      animation: explode 0.6s ease-out;
+      pointer-events: none;
+    }
+
+    @keyframes explode {
+      0% {
+        transform: scale(0.5);
+        opacity: 1;
+      }
+      50% {
+        transform: scale(1.5);
+        opacity: 0.8;
+      }
+      100% {
+        transform: scale(2);
+        opacity: 0;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <div id="game">
+    <div id="left-panel">
+      <h2>Открытые элементы</h2>
+      <div id="open-elements"></div>
+      <button id="sort">Сортировать</button>
+    </div>
+    <div id="right-panel">
+      <h2>Поле для экспериментов</h2>
+      <div id="experiment-field"></div>
+    </div>
+  </div>
+  <div id="message"></div>
+  <div id="trash-bin">🗑️</div>
+  <script src="script.js"></script>
+</body>
+</html>
